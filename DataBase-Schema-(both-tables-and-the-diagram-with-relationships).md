@@ -13,8 +13,8 @@
 
 | column name | data type | details                           |
 |-------------|-----------|-----------------------------------|
-| id          | integer   | not null, primary key            |
-| owner_id    | integer   | not null, foreign key            |
+| id          | integer   | not null, primary key             |
+| ownerId     | integer   | not null, foreign key             |
 | name        | string    | not null                          |
 | address     | string    | not null                          |
 | city        | string    | not null                          |
@@ -24,29 +24,29 @@
 | category    | string    | not null                          |
 | description | text      |                                   |
 
-* `owner_id` references `users` table
+* `ownerId` references `users` table
 
 ## `reviews`
 
 | column name  | data type | details                           |
 |--------------|-----------|-----------------------------------|
-| id           | integer   | not null, primary key            |
-| user_id      | integer   | not null, foreign key            |
-| business_id  | integer   | not null, foreign key            |
+| id           | integer   | not null, primary key             |
+| userId       | integer   | not null, foreign key             |
+| businessId   | integer   | not null, foreign key             |
 | rating       | integer   | not null                          |
 | content      | text      |                                   |
 
-* `user_id` references `users` table  
-* `business_id` references `businesses` table
+* `userId` references `users` table  
+* `businessId` references `businesses` table
 
 ## `images`
 
 | column name  | data type | details                           |
 |--------------|-----------|-----------------------------------|
-| id           | integer   | not null, primary key            |
-| user_id      | integer   | not null, foreign key            |
-| business_id  | integer   | not null, foreign key            |
+| id           | integer   | not null, primary key             |
+| userId       | integer   | not null, foreign key             |
+| businessId   | integer   | not null, foreign key             |
 | url          | string    | not null                          |
 
-* `user_id` references `users` table  
-* `business_id` references `businesses` table
+* `userId` references `users` table  
+* `businessId` references `businesses` table

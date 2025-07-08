@@ -20,7 +20,7 @@
 | city        | string    | not null                          |
 | state       | string    | not null                          |
 | zip_code    | string    | not null                          |
-| price_range | decimal   | not null                          |
+| price_range | string    | not null                          |
 | category    | string    | not null                          |
 | description | text      |                                   |
 
@@ -51,4 +51,4 @@
 * `userId` references `users` table  
 * `businessId` references `businesses` table
 
-![Yelp Diagram (1)](https://github.com/user-attachments/assets/762af3df-62cd-488c-8d03-86349ec43d64)
+![Yelp DB Schema](https://github.com/user-attachments/assets/e051b2f8-7414-4d19-b9e1-e7edf103d498)

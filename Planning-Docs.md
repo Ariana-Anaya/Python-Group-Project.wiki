@@ -5,4 +5,4 @@
 5. Frontend Routes
 6. Wireframes
 7. Redux State Shape
-8. Kanban / Scrum Board
+8. Kanban / Scrum Board - https://github.com/users/Ccichariy/projects/6/views/6

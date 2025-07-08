@@ -51,4 +51,4 @@
 * `userId` references `users` table  
 * `businessId` references `businesses` table
 
-![Yelp DB Schema](https://github.com/user-attachments/assets/e051b2f8-7414-4d19-b9e1-e7edf103d498)
+![Yelp DB Schema (1)](https://github.com/user-attachments/assets/a86e22f2-11a8-4d8e-b79e-319969de14b6)

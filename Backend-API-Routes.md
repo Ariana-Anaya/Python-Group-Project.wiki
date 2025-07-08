@@ -1,5 +1,5 @@
 API Documentation
-USER AUTHENTICATION/AUTHORIZATION
+# USER AUTHENTICATION/AUTHORIZATION
 All endpoints that require authentication
 All endpoints that require a current user to be logged in.
 
@@ -38,7 +38,7 @@ Body:
   "message": "Forbidden"
 
 }
-Get the Current User
+## Get the Current User
 Returns the information about the current user that is logged in.
 
 Require Authentication: false
@@ -92,7 +92,7 @@ Body:
   "user": null
 
 }
-Log In a User
+## Log In a User
 Logs in a current user with valid credentials and returns the current user's information.
 
 Require Authentication: false
@@ -184,7 +184,7 @@ Body:
   }
 
 }
-Sign Up a User
+# Sign Up a User
 Creates a new user, logs them in as the current user, and returns the current user's information.
 
 Require Authentication: false
@@ -294,8 +294,8 @@ Body:
   }
 
 }
-Businesses
-Get all Businesses
+# Businesses
+## Get all Businesses
 Returns all the businesses.
 
 Require Authentication: false
@@ -357,7 +357,7 @@ Body:
   ]
 
 }
-Get all Businesses owned by the Current User
+## Get all Businesses owned by the Current User
 Returns all the businesses owned (created) by the current user.
 
 Require Authentication: true
@@ -419,7 +419,7 @@ Body:
   ]
 
 }
-Get details of a Business from an id
+## Get details of a Business from an id
 Returns the details of a business specified by its id.
 
 Require Authentication: false
@@ -523,7 +523,7 @@ Body:
   "message": "Business couldn't be found"
 
 }
-Create a Business
+## Create a Business
 Creates and returns a new business.
 
 Require Authentication: true
@@ -639,7 +639,7 @@ Body:
   }
 
 }
-Add an Image to a Business based on the Business's id
+## Add an Image to a Business based on the Business's id
 Create and return a new image for a business specified by id.
 
 Require Authentication: true
@@ -701,7 +701,7 @@ Body:
   "message": "Business couldn't be found"
 
 }
-Edit a Business
+## Edit a Business
 Updates and returns an existing business.
 
 Require Authentication: true
@@ -835,7 +835,7 @@ Body:
   "message": "Business couldn't be found"
 
 }
-Delete a Business
+## Delete a Business
 Deletes an existing business.
 
 Require Authentication: true
@@ -879,8 +879,8 @@ Body:
   "message": "Business couldn't be found"
 
 }
-REVIEWS
-Get all Reviews of the Current User
+# REVIEWS
+## Get all Reviews of the Current User
 Returns all the reviews written by the current user.
 
 Require Authentication: true
@@ -974,7 +974,7 @@ Body:
   ]
 
 }
-Get all Reviews by a Business's id
+## Get all Reviews by a Business's id
 Returns all the reviews that belong to a business specified by id.
 
 Require Authentication: false
@@ -1058,7 +1058,7 @@ Body:
   "message": "Business couldn't be found"
 
 }
-Create a Review for a Business based on the Business's id
+## Create a Review for a Business based on the Business's id
 Create and return a new review for a business specified by id.
 
 Require Authentication: true
@@ -1166,7 +1166,7 @@ Body:
   "message": "User already has a review for this business"
 
 }
-Add an Image to a Review based on the Review's id
+## Add an Image to a Review based on the Review's id
 Create and return a new image for a review specified by id.
 
 Require Authentication: true
@@ -1240,7 +1240,7 @@ Body:
   "message": "Maximum number of images for this resource was reached"
 
 }
-Edit a Review
+## Edit a Review
 Update and return an existing review.
 
 Require Authentication: true
@@ -1334,7 +1334,7 @@ Body:
   "message": "Review couldn't be found"
 
 }
-Delete a Review
+## Delete a Review
 Delete an existing review.
 
 Require Authentication: true
@@ -1379,8 +1379,8 @@ Body:
 
 }
 
-IMAGES
-Delete a Business Image
+# IMAGES
+## Delete a Business Image
 Delete an existing image for a Business.
 
 Require Authentication: true
@@ -1424,7 +1424,7 @@ Body:
   "message": "Business Image couldn't be found"
 
 }
-Delete a Review Image
+## Delete a Review Image
 Delete an existing image for a Review.
 
 Require Authentication: true

@@ -50,3 +50,5 @@
 
 * `userId` references `users` table  
 * `businessId` references `businesses` table
+
+![Yelp Diagram (1)](https://github.com/user-attachments/assets/762af3df-62cd-488c-8d03-86349ec43d64)

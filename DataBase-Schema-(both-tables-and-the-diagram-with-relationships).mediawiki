@@ -1,0 +1,2 @@
+DataBase Schema (both tables and the diagram with relationships)!
+![Yelp Diagram](https://github.com/user-attachments/assets/ccc0c392-9baa-4f82-b511-3fe784862c32)

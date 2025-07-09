@@ -10,3 +10,32 @@
 ### If I am a user who is not registered, then a "Demo User" account is an option.  "Demo User" is a button on the form to sign-up and login.  By clicking the button and without creating an account, the website's user access will display, and I can engage.
 
 ## Log Out
+### If I am a user who is registered and want to leave my Yelp account, and keep my information secure, then I can log out.  The log-out feature is a button within the navigation that is easily visible on any page of the website.  By clicking the log-out button, my user session ends, and the website automatically returns to the Yelp website's landing Home page. This feature secures my account.      
+
+# Businesses
+
+## /businesses
+
+## /businesses/:id
+
+## Search Features
+
+# Reviews
+
+## Creating
+
+## Editing
+
+## Deleting
+
+# Business Owners
+
+## Adding
+
+## Managing
+
+# Images
+
+## Adding
+
+## Viewing

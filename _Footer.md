@@ -1,39 +1,92 @@
-# MVP List
-
-FauxTwitterClone, a Twitter clone, is a website for users to share brief thoughts, engage in light discussion, post memes, and spread propaganda.
-
-## 1. New account creation, log in, log out, and guest/demo login
-
-* Users can sign up, log in, and log out.
-* Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (like fauxtweeting and fauxliking posts).
-* Logged in users are directed to their profile page which displays their fauxtweets.
-* Logged out users are directed to a page displaying several recent fauxtweets.
-
-## 2. FauxTweets
-
-* Logged in users can post fauxtweets.
-* Logged in users can edit and delete their own fauxtweets.
-* All users can view a sampling of the most recent fauxtweets.
-
-## 3. FauxComments
-
-* Logged in users can post fauxcomments on fauxtweets.
-* Logged in users can edit and delete their own fauxcomments.
-* All users can view fauxcomments on fauxtweets.
-
-## 4. FauxLikes
-
-* Logged in users can fauxlike fauxtweets and fauxcomments.
-* Logged in users can remove their own fauxlike from fauxtweets and fauxcomments.
-* All users can see how many users have fauxliked a fauxtweet or fauxcomment.
-
-## 5. FauxTags
-
-* Logged in users can add fauxtags to their fauxtweets.
-* All users can click on fauxtags to view a list of recent fauxtweets that contain that fauxtag.
-
-## 6. Bonus Features
-
-* Display a list of recent commonly used fauxtags.
-* Users can search for other users to view all of their fauxtweets.
+{
+   users: {
+      1: {
+         id: 1,
+         username: "Demo",
+         email: "demo@aa.io"
+      },
+   },
+   todolists: {
+      1: {
+         id: 1,
+         title: "Chores",
+         description: "",
+         todo_item_ids: [1, 2, 3, 4]
+      },
+      2: {
+         id: 2,
+         title: "Groceries",
+         description: "Things I've eaten and need more of",
+         todo_item_ids: [5, 6, 7, 8]
+      },
+   },
+   todos: {
+      1: {
+         id: 1,
+         title: "Kitchen counters",
+         description: "disinfect and rinse",
+         complete: false,
+         todolist_id: 1
+      },
+      2: {
+         id: 2,
+         title: "Clean toilet",
+         description: "disinfect and rinse",
+         complete: false,
+         todolist_id: 1
+      },
+      3: {
+         id: 3,
+         title: "Vacuum living room",
+         description: "",
+         complete: true,
+         todolist_id: 1
+      },
+      4: {
+         id: 4,
+         title: "Laundry",
+         description: "Wash, Dry, Fold AND put it away, please",
+         complete: false,
+         todolist_id: 1
+      },
+      5: {
+         id: 5,
+         title: "Bananas",
+         description: "organic, slightly green",
+         complete: false,
+         todolist_id: 2
+      },
+      6: {
+         id: 6,
+         title: "Eggs",
+         description: "",
+         complete: false,
+         todolist_id: 2
+      },
+      7: {
+         id: 7,
+         title: "Bread",
+         description: "",
+         complete: false,
+         todolist_id: 2
+      },
+      8: {
+         id: 8,
+         title: "Peanut Butter",
+         description: "it better be crunchy",
+         complete: false,
+         todolist_id: 2
+      },
+   },
+   session: {
+      user: {
+         id: 1,
+         name: 'Demo'
+      }
+   },
+   errors: [
+         "Unauthorized",
+         "Incorrect username/password combination",
+         "Title cannot exceed 20 characters in length"
+      ]
+}

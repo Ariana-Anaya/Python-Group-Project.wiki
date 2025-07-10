@@ -14,20 +14,30 @@
 
 # Businesses
 
-## /businesses
-
-## /businesses/:id
+#### businesses/new
+#### /businesses
+#### /businesses/:id
+#### /businesses/:businessId/edit
 
 ### As a user, a list of all businesses on the platform is displayed to help discover new places.  When I am logged in as a user, my business(es) are added to the Yelp website using a form.  Adding a company to the listings will allow other users to find and review my business. To keep a business's information up to date, a business owner will make changes to their listing on the website.  If a business owner deletes their business from the listings on the platform, then they can remove it from the website, and it will no longer display to other users.    
 
 # Reviews
 
+#### /businesses/:businessId/reviews/new
+#### /businesses/:businessId
+#### /reviews/:reviewId/edit
+
 ### For reviews, all feedback for a business is available to any user, providing insight into the experiences of other customers. While logged in, I am able to add a review to any business, sharing my perspective. I can also update my review if my experience changes, or delete it if I no longer wish to share it with others.
 
 # Search/Filter
 
+#### /businesses
+
 ### Searching for businesses by name, category, or price helps narrow down the options. The search results appear in an organized list, making it easy to browse and find places that fit my needs.
 
 # Images
+
+#### /businesses/:businessId/images/new
+#### /businesses/:businessId
 
 ### Images posted by users are displayed on each business’s page, giving a visual preview before visiting. As a logged-in user, I have the ability to upload images to businesses I own or have visited. If I need to, I can remove any images I have added, maintaining control over my shared content.

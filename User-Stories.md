@@ -18,7 +18,7 @@
 
 ## /businesses/:id
 
-## Search Features
+As a user, a list of all businesses on the platform is displayed to help discover new places.  When I am logged in as a user, my business(es) are added to the Yelp website using a form.  Adding a company to the listings will allow other users to find and review my business. To keep a business's information up to date, a business owner will make changes to their listing on the website.  If a business owner deletes their business from the listings on the platform, then they can remove it from the website, and it will no longer display to other users.    
 
 # Reviews
 
@@ -28,7 +28,7 @@
 
 ## Deleting
 
-# Business Owners
+# Search/Filter
 
 ## Adding
 

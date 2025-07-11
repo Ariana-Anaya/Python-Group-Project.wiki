@@ -1,67 +1,53 @@
-User-facing routes
+**User-facing routes**
 
-/login
+**/login**
 
-Log in page
-This page displays a login form for users to access their accounts.
+Log in page 
+This page displays a log in form
 
-GET /login
-POST /login
+* GET /login
+* POST /login
 
-/signup
+**/signup**
 
 Sign up page
-This page displays a signup form for users to create an account.
+This page displays a signup form
+* GET /signup
+* POST /signup
 
-GET /signup
-POST /signup
-
-/
+**/**
 
 Home page
-This page displays the ten most recent posts (or items) along with their associated likes or reactions. The navigation bar updates based on login state. Logged-in users can like/unlike posts and edit/delete their own content.
+This page displays the ten most recent reviews, as well as a navigation bar with login/signup or logout buttons. Each review has an update and delete button if it belongs to the currently logged in user.
 
-GET /
-POST /posts/:id/likes
-DELETE /posts/:id/likes
+* GET /
 
-/posts
+**/reviews**
 
-New post form
-This page displays a form that allows a logged-in user to create a new post or item. The navigation bar appears at the top of the page.
+New review form
+This page displays a form with which a logged in user can craft a new review, as well as a navigation bar with login/signup or logout buttons.
 
-POST /posts
+* POST /reviews
 
-/posts/:id
+**/reviews/:id**
+Review detail page
+This page displays individual reviews, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the review, this page also displays an update and delete button.
+* GET /reviews/:id
 
-Post detail page
-This page displays a single post or item in full detail, including associated comments and likes. Logged-in users can like/unlike the post and comments, add comments, and edit/delete their own comments or posts.
+**/reviews/:id/edit**
+Edit review form
+This page allows the owner of a review to update it. It is only accessible to the user who created the review.
 
-GET /posts/:id
-POST /posts/:id/likes
-DELETE /posts/:id/likes
-POST /posts/:id/comments
-DELETE /posts/:id/comments
+* GET /reviews/:id/edit
+* POST /reviews/:id/edit
 
-/posts/:id/edit
 
-Edit post form
-This page allows the owner of a post to update it. It is only accessible to the user who created the post.
-
-GET /posts/:id/edit
-POST /posts/:id/edit
-
-/profile
-
+**/profile**
 User profile page
 Displays information about the currently logged-in user. Includes links to edit profile settings or view user-specific data.
 
-GET /profile
-
-/logout
-
+**/logout**
 Logout action
 Clears the current session and redirects the user to the homepage.
 
-GET /logout
-
+* GET /logout

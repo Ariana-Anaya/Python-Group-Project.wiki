@@ -1,7 +1,4 @@
 
-![20250710_160942](https://github.com/user-attachments/assets/4e8a8f52-d7b7-4b6d-9676-9239a25e87cb)
-
-
 User-facing wireframe routes
 
 /login
@@ -60,3 +57,18 @@ Logout action
 Clears the current user session and redirects to the homepage. Usually triggered by a logout button in the navigation bar.
 
 GET /logout
+
+
+![1000002704](https://github.com/user-attachments/assets/70a95cc5-09ca-4b86-8e40-a107b42ebbe9)
+
+
+![1000002706](https://github.com/user-attachments/assets/f169959a-19d4-42da-8b37-1d04ae4da117)
+
+
+![1000002705](https://github.com/user-attachments/assets/1d2699b0-d081-4d36-9f00-dde1f0776572)
+
+
+![20250710_160942](https://github.com/user-attachments/assets/4e8a8f52-d7b7-4b6d-9676-9239a25e87cb)
+
+
+

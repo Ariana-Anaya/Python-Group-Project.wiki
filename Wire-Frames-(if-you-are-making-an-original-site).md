@@ -58,8 +58,7 @@ Clears the current user session and redirects to the homepage. Usually triggered
 
 GET /logout
 
-
-![1000002704](https://github.com/user-attachments/assets/70a95cc5-09ca-4b86-8e40-a107b42ebbe9)
+![unnamed](https://github.com/user-attachments/assets/3bf8d1b7-c04e-4744-b4f2-f20cedcddb33)
 
 
 ![1000002706](https://github.com/user-attachments/assets/f169959a-19d4-42da-8b37-1d04ae4da117)

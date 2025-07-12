@@ -1,1 +1,0 @@
-Add your two sections of the project.  Our instructor will approve our planning document from this Wiki.  We code once we receive the approval.

@@ -6,14 +6,14 @@ Log in page
 This page displays a log in form
 
 * GET /login
-* POST /login
+* BUSINESSES /login
 
 **/signup**
 
 Sign up page
 This page displays a signup form
 * GET /signup
-* POST /signup
+* BUSINESSES /signup
 
 **/**
 
@@ -27,7 +27,7 @@ This page displays the ten most recent reviews, as well as a navigation bar with
 New review form
 This page displays a form with which a logged in user can craft a new review, as well as a navigation bar with login/signup or logout buttons.
 
-* POST /reviews
+* BUSINESSES /reviews
 
 **/reviews/:id**
 Review detail page
@@ -39,11 +39,11 @@ Edit review form
 This page allows the owner of a review to update it. It is only accessible to the user who created the review.
 
 * GET /reviews/:id/edit
-* POST /reviews/:id/edit
+* BUSINESSES /reviews/:id/edit
 
 
-**/profile**
-User profile page
+**/BUSINESSES**
+User Business page
 Displays information about the currently logged-in user. Includes links to edit profile settings or view user-specific data.
 
 **/logout**

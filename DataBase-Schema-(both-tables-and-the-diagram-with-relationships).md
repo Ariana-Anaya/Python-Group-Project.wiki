@@ -23,6 +23,8 @@
 | price_range | string    | not null                          |
 | category    | string    | not null                          |
 | description | text      |                                   |
+| createdAt   | datetime  |                                   |
+| updatedAt   | datetime  |                                   |
 
 * `ownerId` references `users` table
 
@@ -35,6 +37,8 @@
 | businessId   | integer   | not null, foreign key             |
 | rating       | integer   | not null                          |
 | content      | text      |                                   |
+| createdAt    | datetime  |                                   |
+| updatedAt    | datetime  |                                   |
 
 * `userId` references `users` table  
 * `businessId` references `businesses` table
@@ -51,4 +55,4 @@
 * `userId` references `users` table  
 * `businessId` references `businesses` table
 
-![Yelp DB Schema (1)](https://github.com/user-attachments/assets/a86e22f2-11a8-4d8e-b79e-319969de14b6)
+[Yelp DB Schema Updated.pdf](https://github.com/user-attachments/files/21223853/Yelp.DB.Schema.Updated.pdf)

@@ -55,4 +55,4 @@
 * `userId` references `users` table  
 * `businessId` references `businesses` table
 
-[Yelp DB Schema Updated.pdf](https://github.com/user-attachments/files/21223853/Yelp.DB.Schema.Updated.pdf)
+<img width="1186" height="674" alt="Yelp DB Schema Updated" src="https://github.com/user-attachments/assets/20a3c1e9-cbb5-4887-88d4-3136673caff4" />
